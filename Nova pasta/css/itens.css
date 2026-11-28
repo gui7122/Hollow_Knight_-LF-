@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Henny+Penny&family=Lora:ital,wght@0,400..700;1,400..700&family=Mouse+Memoirs&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+BE+WAL+Guides&display=swap');
+ 
+ .menu ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+ } 
+ .H{
+    flex-direction: column;
+     display: flex;
+    justify-content: space-around;
+    color:blueviolet;
+ }
+img{
+   width: 100px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.logo {
+   display: flex;
+   align-items: center;
+   
+}
+
+.menu ul li{
+   margin: 20px;
+   display: flex;
+   align-items: center;
+   flex-direction: column;
+}
+.menu a{
+   display: flex;
+   align-items: center;
+   padding: 10px 16px;
+   color:beige;
+}
+.logo-symbolo{
+   width: 42px;
+   height: 42px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-weight: bold;
+}
+
+.section-header{
+   flex-direction: column;
+   align-items: center;
+   text-align: center;
+}
+.Fundo{
+  margin: 0;
+  height: auto;
+  
+  background-size: cover;
+  background-position: center; 
+  background-repeat: no-repeat; 
+  
+}
+body{
+   background-size: cover;
+   background-position:center; 
+   background-repeat: no-repeat;
+   background-image: url(../img/fundo4.png);
+  
+}
+.header-conteiner{
+   display: flex;
+   align-items:center;
+   justify-content: space-between;
+   flex-direction: row;
+   min-height: 80px;
+   gap: 30px;
+   z-index: 100;
+   top: 0;
+   justify-items: end;
+}
