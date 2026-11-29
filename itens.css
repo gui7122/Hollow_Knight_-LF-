@@ -63,7 +63,7 @@ body{
    background-size: cover;
    background-position:center; 
    background-repeat: no-repeat;
-   background-image: url(../img/fundo4.png);
+   background-image: url(../img/final.png);
   
 }
 .header-conteiner{
@@ -77,3 +77,49 @@ body{
    top: 0;
    justify-items: end;
 }
+
+.container-cartoes {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+   gap: 20px; /* Espaço entre os cartões */
+   max-width: 1200px;
+   margin: 0 auto;
+ }
+ 
+ /* Visual individual de cada cartão */
+ .cartao {
+   background-color: #16213e;
+   color: #ffffff;
+   border-radius: 12px;
+   overflow: hidden;
+   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+   transition: transform 0.2s;
+ }
+ 
+ /* Efeito leve ao passar o mouse */
+ .cartao:hover {
+   transform: translateY(-5px);
+ }
+ 
+ .cartao img {
+   width: 90%;
+   height: 170px;
+   /* object-fit: cover; Evita que a imagem fique esticada ou distorcida */
+   align-items: center;
+ }
+ 
+ .cartao h2 {
+   font-size: 1.4rem;
+   padding: 15px 15px 5px;
+ }
+ 
+ .cartao p {
+   font-size: 0.95rem;
+   color: #cccccc;
+   padding: 0 15px 20px;
+   line-height: 1.4;
+ }
+
+ h1{
+    color: blueviolet;
+ }

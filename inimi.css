@@ -116,9 +116,10 @@ body{
  }
  
  .cartao img {
-   width: 70%;
+   width: 90%;
    height: 170px;
-   object-fit: cover; /* Evita que a imagem fique esticada ou distorcida */
+   /* object-fit: cover; Evita que a imagem fique esticada ou distorcida */
+   align-items: center;
  }
  
  .cartao h2 {
